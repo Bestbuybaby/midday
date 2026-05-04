@@ -14,7 +14,7 @@
     "change-case": "^5.4.4",
     "chrono-node": "^2.9.0",
     "date-fns": "^4.1.0",
-    "uuid": "^13.0.0"
+    "uuid": "^14.0.0"
   },
   "exports": {
     ".": "./src/index.ts",
