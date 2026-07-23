@@ -12,7 +12,7 @@
   "dependencies": {
     "@ai-sdk/openai": "catalog:",
     "@fast-csv/format": "catalog:",
-    "@hono/node-server": "^1.19.11",
+    "@hono/node-server": "^2.0.11",
     "@midday/accounting": "workspace:*",
     "@midday/app-store": "workspace:*",
     "@midday/banking": "workspace:*",
